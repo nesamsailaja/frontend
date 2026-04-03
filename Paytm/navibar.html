@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body{
+            font-family: sans-serif;
+            background-color: whitesmoke;
+            margin: 0px;
+        }
+        .navbar{
+            display:flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: white;
+            padding: 1% 3%;
+            box-shadow: 7px 6px 8px gray;
+            
+        }
+        .menu{
+            display:flex;
+            gap: 20px;
+        }
+        .download_sign{
+            color: #082970;
+            font-weight: 500;
+            text-decoration: none;
+
+        }
+        .download_sign button{
+            padding: 6px 15px 6px 2px;
+            border-radius: 999px;
+            color: white;
+            background-color: #082970;
+            border: none;
+            margin-left: none;
+        }
+        .download_sign .fa-user{
+            border-radius: 50%;
+            background-color: #00baf2;
+            padding: 10px;
+            margin-right: 10px;
+        }
+        .list li{
+            position: relative;
+        }
+        .dropdown{
+            display: none;
+            position: absolute;
+            top: 100%;
+            width: 160px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 5px 6px 7px gray;
+        }
+        .dropdown li a{
+            text-decoration: none;
+        }
+        .dropdown li{
+            padding: 10px 0px;
+        }
+        .list li:hover .dropdown{
+            display: block;
+        }
+    </style>
+
+</head>
+<body>
+    <header class="navbar">
+
+        <div>
+            <img src="https://pwebassets.paytm.com/commonwebassets/paytmweb/header/images/logo_new.svg" alt="">
+        </div>
+        <ul class="list" type="none">
+
+            <li>
+                Recharge & Bills <i class="fa-solid fa-angle-down"></i>
+                <ul class="dropdown" type="none">
+                    <li><a href="">Mobile Recharge</a></li>
+                    <li><a href="">Electricity bill</a></li>
+                    <li><a href="">DTH Recharge</a></li>
+                    <li><a href="">Municipal bill</a></li>
+                    <li><a href="">Water bill</a></li>
+                    <li><a href="">Gas & Cylinder</a></li>
+                    <li><a href="">Loan EMI</a></li>
+                    <li><a href="">Insurance Premium</a></li>
+                    <li><a href="">Challan</a></li>
+                </ul>
+            </li>
+        </ul>
+
+        <ul class="menu" type="none">
+            <li>Recharge & Bills<i class="fa-solid fa-angle-down"></i></li>
+            <li>Ticket Booking<i class="fa-solid fa-angle-down"></i></li>
+            <li>Payments & Service<i class="fa-solid fa-angle-down"></i></li>
+            <li>Paytm for Business<i class="fa-solid fa-angle-down"></i></li>
+            <li>Company<i class="fa-solid fa-angle-down"></i></li>
+        </ul>
+
+        <div class="download_sign">
+            <a href=""><i class="fa-solid fa-download"></i>Download App</a>
+            <button><i class="fa-regular fa-user"></i>sign in</button>
+        </div>
+    </header>
+    <footer>
+        <div>
+            <span>
+                +
+            </span>
+            <span>
+                Investor Relations
+            </span>
+        </div>
+    </footer>
+</body>
+</html>
